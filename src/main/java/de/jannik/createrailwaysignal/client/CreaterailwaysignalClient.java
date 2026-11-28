@@ -45,8 +45,10 @@ public class CreaterailwaysignalClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
         ModKilometerContent.registerClient();
+        FlexiTrackClient.register();
         CameraConfig.load();
         RailwaySignalConfigs.registerClient();
+        SignalDirectionOverlay.register();
         BankingSettingsClient.register();
         CameraCommand.register();
         TrainSpeedHudCommand.register();
@@ -54,6 +56,7 @@ public class CreaterailwaysignalClient implements ClientModInitializer {
         RealismDebugClientCommand.register();
         registerClientEvents();
         HudRenderCallback.EVENT.register(TrainSpeedHud::render);
+        HudRenderCallback.EVENT.register(PreciseTrackOverlay::render);
         TrackVisualChunkListener.register();
         WorldRenderEvents.AFTER_TRANSLUCENT.register(context ->
                 GhostTrackBlockEntities.renderEmbankments(context.matrixStack(), context.consumers()));

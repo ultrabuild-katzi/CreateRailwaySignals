@@ -22,6 +22,12 @@ public class CRailwaySignalClientConfig extends ConfigBase {
 
     public final ConfigFloat horizontalOffset = f(0f, -Float.MAX_VALUE, Float.MAX_VALUE, "horizontalOffset", Comments.horizontalOffset);
 
+    public final ConfigGroup trackOverlay = group(0, "trackOverlay", Comments.trackOverlay);
+
+    public final ConfigBool showPreciseTrackOverlay = b(true, "showPreciseTrackOverlay", Comments.showPreciseTrackOverlay);
+
+    public final ConfigBool showSignalDirectionArrows = b(false, "showSignalDirectionArrows", Comments.showSignalDirectionArrows);
+
     public final ConfigGroup banking = group(0, "banking", Comments.banking);
 
     public final ConfigBool tiltRiders = b(true, "tiltRiders", Comments.tiltRiders);
@@ -45,6 +51,9 @@ public class CRailwaySignalClientConfig extends ConfigBase {
         static String position = "The corner of the screen the train speedometer HUD is anchored to.";
         static String verticalOffset = "Moves the train speedometer HUD vertically, as a multiplier of its own text size. 0 = no offset.";
         static String horizontalOffset = "Moves the train speedometer HUD horizontally, as a multiplier of its own text size. 0 = no offset.";
+        static String trackOverlay = "Display settings for track information and signal directions.";
+        static String showPreciseTrackOverlay = "Show track direction, position delta, curve radius, length, and gradient while looking at or placing track.";
+        static String showSignalDirectionArrows = "Show direction arrows on nearby signal blocks. Speed limiters and pre-light signals use their graph color; railway signals use the section colors on each side (gray until available).";
         static String banking = "Personal banking rendering settings. A server may temporarily override these while connected; your saved preferences are not changed.";
         static String tiltRiders = "Visually lean entities riding seats on a train to match the carriage's bank angle.";
         static String invertTrackBanking = "Reverse only the rendered track and embankment banking. Does not change stored cant or train positioning. Cached track geometry refreshes automatically.";

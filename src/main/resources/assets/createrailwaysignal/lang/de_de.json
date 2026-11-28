@@ -10,5 +10,15 @@
   "crs.camera.off": "Standard-Zoomverhalten von Create wiederhergestellt.",
   "crs.camera.reset": "Zoom auf Standard normalisiert. Funktion bleibt EIN.",
   "crs.camera.state.on": "Funktion ist EIN (kein Zoom-In).",
-  "crs.camera.state.off": "Funktion ist AUS (Create-Standard)."
+  "crs.camera.state.off": "Funktion ist AUS (Create-Standard).",
+  "item.createrailwaysignal.flexi_track.tooltip.connect": "Platzieren, anklicken, dann Ziel anklicken für eine Kurve",
+  "item.createrailwaysignal.flexi_track.variant": "%s (Flexi)",
+  "item.createrailwaysignal.flexi_track.tooltip.marker": "Goldenes F: Flexi-Gleis mit genauer Winkeleinstellung",
+  "key.categories.createrailwaysignal": "Create Railway Signals",
+  "item.createrailwaysignal.flexi_track.tooltip.lock": "K: aktuellen Blickwinkel sperren / entsperren",
+  "item.createrailwaysignal.flexi_track.tooltip.scroll": "Alt + Scrollen: Winkel ±1° (Alt + Shift + Scrollen: ±15°)",
+  "block.createrailwaysignal.flexi_track": "Flexi-Gleis",
+  "createrailwaysignal.flexi_track.hud.locked": "Flexi: %s (gesperrt)",
+  "createrailwaysignal.flexi_track.hud.free": "Flexi: %s (Blick)",
+  "key.createrailwaysignal.flexi_track_lock": "Flexi-Gleis: Winkelsperre umschalten"
 }

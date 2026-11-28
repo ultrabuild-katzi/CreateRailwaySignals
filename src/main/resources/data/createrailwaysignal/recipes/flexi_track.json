@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "create:track"
+    }
+  ],
+  "result": {
+    "item": "createrailwaysignal:flexi_track",
+    "count": 1
+  }
+}

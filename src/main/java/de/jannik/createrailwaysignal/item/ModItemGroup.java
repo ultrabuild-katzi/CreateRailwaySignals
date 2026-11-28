@@ -33,6 +33,7 @@ public class ModItemGroup {
                         entries.add(ModBlocks.WHISTLE_BLOCK.asItem());
                         entries.add(ModBlocks.PRE_LIGHT_SIGNAL.asItem());
                         entries.add(ModKilometerContent.KILOMETER_MARKER.asItem());
+                        entries.add(de.jannik.createrailwaysignal.flexi.FlexiTrackContent.ITEM);
 
                         // The rest
                         entries.add(ModBlocks.TRAIN_LIGHT.asItem());

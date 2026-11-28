@@ -50,5 +50,15 @@
   "crs.camera.off": "Create's default zoom behavior restored.",
   "crs.camera.reset": "Zoom normalized to default. Feature stays ON.",
   "crs.camera.state.on": "Feature is ON (no zoom-in).",
-  "crs.camera.state.off": "Feature is OFF (Create default)."
+  "crs.camera.state.off": "Feature is OFF (Create default).",
+  "item.createrailwaysignal.flexi_track.tooltip.connect": "Place it, click it, then click a target to connect with a curve",
+  "item.createrailwaysignal.flexi_track.variant": "%s (Flexi)",
+  "item.createrailwaysignal.flexi_track.tooltip.marker": "Gold F marker: exact-angle Flexi Track",
+  "key.categories.createrailwaysignal": "Create Railway Signals",
+  "item.createrailwaysignal.flexi_track.tooltip.lock": "K: lock / unlock the current look angle",
+  "item.createrailwaysignal.flexi_track.tooltip.scroll": "Alt + Scroll: angle ±1° (Alt + Shift + Scroll: ±15°)",
+  "block.createrailwaysignal.flexi_track": "Flexi Track",
+  "createrailwaysignal.flexi_track.hud.locked": "Flexi: %s (locked)",
+  "createrailwaysignal.flexi_track.hud.free": "Flexi: %s (look)",
+  "key.createrailwaysignal.flexi_track_lock": "Flexi Track: Toggle Angle Lock"
 }

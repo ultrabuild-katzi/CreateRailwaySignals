@@ -28,7 +28,8 @@
     "minecraft": "${minecraft_version}"
   },
   "recommends": {
-    "realism": "*"
+    "realism": "*",
+    "railways": "*"
   },
   "accessWidener" : "create_railway_signal.accesswidener",
   "custom": {

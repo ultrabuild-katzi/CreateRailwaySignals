@@ -74,6 +74,7 @@ public class Createrailwaysignal implements ModInitializer {
         RailwaySignalConfigs.register();
         ModItems.registerModItems();
         ModKilometerContent.register();
+        de.jannik.createrailwaysignal.flexi.FlexiTrackContent.register();
 //        TrainLightCompat.register();
         LOGGER.info("Initialized mod");
         REGISTRATE.register();

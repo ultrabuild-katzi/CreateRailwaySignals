@@ -1,6 +1,8 @@
 {
   "replace": false,
   "values": [
+    "createrailwaysignal:flexi_track",
+    "#createrailwaysignal:snr_flexi_tracks",
     "createrailwaysignal:whistle_block",
     "createrailwaysignal:track_limit",
     "createrailwaysignal:light_signal_speed",

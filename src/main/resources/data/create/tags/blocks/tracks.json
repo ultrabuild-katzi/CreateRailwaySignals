@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "createrailwaysignal:flexi_track",
+    "#createrailwaysignal:snr_flexi_tracks"
+  ]
+}
